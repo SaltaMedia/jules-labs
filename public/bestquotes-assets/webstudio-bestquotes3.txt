@@ -1,97 +1,105 @@
 <style>
-:root{--teal:#427279;--teal-h:#3f6f77;--mint:#8fbcb3;--ink:#183335;--orange:#ff5900;--line:#d9e1e2}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font:400 16px/1.55 Montserrat,Arial,sans-serif;color:#2b3b3d;background:#fff}
-img{max-width:100%;height:auto;display:block}
-h1,h2,h3,p{margin:0}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-h2{font-size:clamp(24px,3vw,30px);line-height:1.25;color:var(--teal-h);font-weight:700}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;border:0;border-radius:6px;background:var(--orange);color:#fff;font:800 18.7px/1 Montserrat,Arial,sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{background:#e65000}
-:focus-visible{outline:3px solid #ffb38a;outline-offset:2px}
-.zip input{width:100%;min-width:0;height:54px;border:1px solid var(--line);border-radius:6px;padding:0 16px;font:500 18px Montserrat,Arial,sans-serif;color:var(--ink);background:#fff}
-.zip input::placeholder{color:#667779}
-.err{display:none;font-weight:600;font-size:14px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.brands{display:flex;align-items:center;justify-content:center;gap:28px 52px;flex-wrap:wrap}
-details{border-bottom:1px solid var(--line)}
-summary{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;cursor:pointer;font-weight:700;font-size:18px;color:var(--ink);list-style:none}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font-weight:500;font-size:26px;line-height:1;color:var(--teal)}
-details[open] summary:after{content:"\2212"}
-details p,details ul{margin:0 0 18px;max-width:75ch}
-footer{background:var(--teal);color:#fff;padding:32px 0;font-size:14px}
-footer .wrap{display:flex;align-items:center;gap:16px 26px;flex-wrap:wrap}
-footer a,footer button{color:#fff;background:none;border:0;padding:0;font:inherit;text-decoration:underline;cursor:pointer}
-footer img{width:140px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-header{z-index:1;position:absolute;inset:0 0 auto;background:rgba(255,255,255,.25)}
-header .wrap{padding:18px 0} header img{width:165px}
-.hero{color:#fff;text-align:center;padding:176px 0 70px;position:relative;isolation:isolate;background:#427279}
-.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(38,78,85,.72)}
-h1{font-size:clamp(32px,4.4vw,48px);line-height:1.18;font-weight:800;max-width:15em;margin-inline:auto;text-wrap:balance}
-.sub{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:38px 0 14px}
-.zip{width:min(500px,100%);margin-inline:auto} .row{display:flex;gap:4px;background:#fff;padding:4px;border-radius:8px} .row input{border-color:#fff} .row .btn{flex:none}
-.err{margin-top:8px} .fine{font-size:15px;margin:14px 0 30px;font-weight:500}
-.icons{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:580px;margin-inline:auto;font-weight:500;font-size:15px;line-height:1.3} .icons svg{display:block;margin:0 auto 8px}
-.brands{padding:52px 20px;color:var(--teal-h)} .brands strong{max-width:16em}
-.protect{background:#fafafa;padding:92px 0} .protect .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center} .protect p{margin-top:24px} .protect .btn{margin-top:32px} .protect img{border-radius:12px;box-shadow:20px 20px 0 var(--mint)}
-.know{padding:92px 0;text-align:center} .know .list{max-width:940px;margin:24px auto 48px;text-align:left}
-@media(max-width:760px){.hero{padding:120px 0 44px}.icons{grid-template-columns:1fr 1fr}.protect,.know{padding:56px 0}.protect .wrap{grid-template-columns:1fr}.protect img{width:calc(100% - 14px);box-shadow:14px 14px 0 var(--mint)}.row .btn{padding:0 16px}}
-.hero{text-align:left;padding:158px 0 72px}
-.hero:before{background:linear-gradient(90deg,rgba(31,66,72,.94) 0%,rgba(31,66,72,.86) 46%,rgba(31,66,72,.12) 82%)}
-.bg{object-position:70% 30%}
-.pitch{max-width:590px} .brands strong{text-wrap:balance}
-h1{margin-inline:0;max-width:12em}
-.sub{font-size:19px;font-weight:500;line-height:1.5;margin:18px 0 26px;max-width:31em}
-.zip{margin-inline:0;width:min(540px,100%)}
-.fine{margin:14px 0 34px}
-.icons{margin-inline:0;max-width:560px}.icons>div{text-align:left}.icons svg{margin:0 0 8px}
-@media(max-width:760px){.hero{padding:112px 0 40px}.hero:before{background:rgba(31,66,72,.84)}.bg{object-position:78% 30%}.sub{font-size:17px}.row{flex-direction:column;gap:6px}.row .btn{width:100%}}
+@font-face{font-family:Montserrat;src:url(https://www.juleslabs.com/bestquotes-assets/montserrat.woff2) format('woff2');font-weight:100 900;font-display:swap}
+.bq-page{margin:0;font:400 16px/1.55 Montserrat,Arial,sans-serif;color:#2b3b3d;background:#fff}
+.bq-header{z-index:1;position:absolute;inset:0 0 auto;background:rgba(255,255,255,.25)}
+.bq-wrap{width:min(1180px,100% - 40px);margin-inline:auto;padding:18px 0}
+.bq-img{max-width:100%;height:auto;display:block;width:165px}
+.bq-hero{color:#fff;position:relative;isolation:isolate;background:#427279;text-align:left;padding:158px 0 72px}
+.bq-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(31,66,72,.94) 0%,rgba(31,66,72,.86) 46%,rgba(31,66,72,.12) 82%)}
+.bq-bg{max-width:100%;display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;object-position:70% 30%}
+.bq-wrap-2{width:min(1180px,100% - 40px);margin-inline:auto}
+.bq-pitch{max-width:590px}
+.bq-h1{margin:0;font-size:clamp(32px,4.4vw,48px);line-height:1.18;font-weight:800;text-wrap:balance;margin-inline:0;max-width:12em}
+.bq-sub{font-size:19px;font-weight:500;line-height:1.5;margin:18px 0 26px;max-width:31em}
+.bq-zip{margin-inline:0;width:min(540px,100%)}
+.bq-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.bq-row{display:flex;gap:4px;background:#fff;padding:4px;border-radius:8px}
+.bq-input{width:100%;min-width:0;height:54px;border:1px solid #d9e1e2;border-radius:6px;padding:0 16px;font:500 18px Montserrat,Arial,sans-serif;color:#183335;background:#fff;border-color:#fff}
+.bq-btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;border:0;border-radius:6px;background:#ff5900;color:#fff;font:800 18.7px/1 Montserrat,Arial,sans-serif;text-decoration:none;cursor:pointer;flex:none}
+.bq-btn:hover{background:#e65000}
+.bq-fine{font-size:15px;font-weight:500;margin:14px 0 34px}
+.bq-icons{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;font-weight:500;font-size:15px;line-height:1.3;margin-inline:0;max-width:560px}
+.bq-div{text-align:left}
+.bq-svg{display:block;margin:0 0 8px}
+.bq-brands{display:flex;align-items:center;justify-content:center;gap:28px 52px;flex-wrap:wrap;padding:52px 20px;color:#3f6f77}
+.bq-strong{max-width:16em;text-wrap:balance}
+.bq-img-2{max-width:100%;height:auto;display:block}
+.bq-protect{background:#fafafa;padding:92px 0}
+.bq-wrap-3{width:min(1180px,100% - 40px);margin-inline:auto;display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.bq-h2{margin:0;font-size:clamp(24px,3vw,30px);line-height:1.25;color:#3f6f77;font-weight:700}
+.bq-p{margin:0;margin-top:24px}
+.bq-btn-2{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;border:0;border-radius:6px;background:#ff5900;color:#fff;font:800 18.7px/1 Montserrat,Arial,sans-serif;text-decoration:none;cursor:pointer;margin-top:32px}
+.bq-btn-2:hover{background:#e65000}
+.bq-img-3{max-width:100%;height:auto;display:block;border-radius:12px;box-shadow:20px 20px 0 #8fbcb3}
+.bq-know{padding:92px 0;text-align:center}
+.bq-list{max-width:940px;margin:24px auto 48px;text-align:left}
+.bq-details{border-bottom:1px solid #d9e1e2}
+.bq-summary{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;cursor:pointer;font-weight:700;font-size:18px;color:#183335;list-style:none}
+.bq-summary:after{content:"+";font-weight:500;font-size:26px;line-height:1;color:#427279}
+.bq-p-2{margin:0 0 18px;max-width:75ch}
+.bq-btn-3{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;border:0;border-radius:6px;background:#ff5900;color:#fff;font:800 18.7px/1 Montserrat,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.bq-btn-3:hover{background:#e65000}
+.bq-footer{background:#427279;color:#fff;padding:32px 0;font-size:14px}
+.bq-wrap-4{width:min(1180px,100% - 40px);margin-inline:auto;display:flex;align-items:center;gap:16px 26px;flex-wrap:wrap}
+.bq-img-4{max-width:100%;height:auto;display:block;width:140px}
+.bq-a{color:#fff;background:none;border:0;padding:0;font:inherit;text-decoration:underline;cursor:pointer}
+@media(max-width:760px){
+.bq-hero{padding:112px 0 40px}
+.bq-hero:before{background:rgba(31,66,72,.84)}
+.bq-bg{object-position:78% 30%}
+.bq-sub{font-size:17px}
+.bq-row{flex-direction:column;gap:6px}
+.bq-btn{padding:0 16px;width:100%}
+.bq-icons{grid-template-columns:1fr 1fr}
+.bq-protect{padding:56px 0}
+.bq-wrap-3{grid-template-columns:1fr}
+.bq-img-3{width:calc(100% - 14px);box-shadow:14px 14px 0 #8fbcb3}
+.bq-know{padding:56px 0}
+}
 </style>
-<div class="page"><header><div class="wrap"><img src="https://h.bestquotes.com/oo/h/assets/images/best-quotes-logo.webp" alt="BestQuotes" width="277" height="94"></div></header>
+<div class="bq-page">
+<header class="bq-header"><div class="bq-wrap"><img alt="BestQuotes" class="bq-img" height="94" src="https://h.bestquotes.com/oo/h/assets/images/best-quotes-logo.webp" width="277"/></div></header>
 <main>
-<section class="hero">
+<section class="bq-hero">
 
-<img class="bg" src="https://h.bestquotes.com/oo/h/assets/images/oo-h-bg-main.webp" alt="" fetchpriority="high">
-<div class="wrap"><div class="pitch">
-<h1>Get Home Security Quotes That Fit Your Home</h1>
-<p class="sub">Enter your ZIP and answer a few quick questions. We’ll connect you with trusted providers so you can compare.</p>
-<form class="zip">
-<label class="sr" for="zip">ZIP code</label>
-<div class="row"><input id="zip" name="zipcode" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Enter ZIP Code" aria-describedby="zip-err">
-<button class="btn" type="submit">Get My Quotes</button></div>
+<img alt="" class="bq-bg" fetchpriority="high" src="https://h.bestquotes.com/oo/h/assets/images/oo-h-bg-main.webp"/>
+<div class="bq-wrap-2"><div class="bq-pitch">
+<h1 class="bq-h1">Get Home Security Quotes That Fit Your Home</h1>
+<p class="bq-sub">Enter your ZIP and answer a few quick questions. We’ll connect you with trusted providers so you can compare.</p>
+<form class="bq-zip">
+<label class="bq-sr" for="zip">ZIP code</label>
+<div class="bq-row"><input aria-describedby="zip-err" autocomplete="postal-code" class="bq-input" id="zip" inputmode="numeric" maxlength="5" name="zipcode" placeholder="Enter ZIP Code" type="text"/>
+<button class="bq-btn" type="submit">Get My Quotes</button></div>
 
 </form>
-<p class="fine">Free to use. No obligation to buy.</p>
-<div class="icons"><div><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5c3 8 13 12 13 24a13 13 0 0 1-26 0c0-6 4-9 6-14 3 2 4 4 4 7 3-4 4-10 3-17z"/><path d="M24 28c2 3 5 4 5 8a5 5 0 0 1-10 0c0-4 3-5 5-8z"/></svg>Fire Protection</div><div><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l28 7-3 12-28-7z"/><path d="M35 20l8 2-2 8-8-2M18 27l-3 12H5M5 33v11"/><circle cx="13" cy="18" r="2"/></svg>Video Surveillance</div><div><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="13" y="9" width="22" height="30" rx="3"/><path d="M18 15h12v6H18zM19 27h.1M24 27h.1M29 27h.1M19 33h.1M24 33h.1M29 33h.1M7 17c-3 5-3 9 0 14M41 17c3 5 3 9 0 14"/></svg>Smart Alarm Systems</div><div><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 24c6-9 12-13 20-13s14 4 20 13c-6 9-12 13-20 13S10 33 4 24z"/><circle cx="24" cy="24" r="7"/><circle cx="24" cy="24" r="2"/></svg>24/7 Monitoring</div></div>
+<p class="bq-fine">Free to use. No obligation to buy.</p>
+<div class="bq-icons"><div class="bq-div"><svg aria-hidden="true" class="bq-svg" fill="none" height="46" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 48 48" width="46"><path d="M24 5c3 8 13 12 13 24a13 13 0 0 1-26 0c0-6 4-9 6-14 3 2 4 4 4 7 3-4 4-10 3-17z"></path><path d="M24 28c2 3 5 4 5 8a5 5 0 0 1-10 0c0-4 3-5 5-8z"></path></svg>Fire Protection</div><div class="bq-div"><svg aria-hidden="true" class="bq-svg" fill="none" height="46" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 48 48" width="46"><path d="M7 11l28 7-3 12-28-7z"></path><path d="M35 20l8 2-2 8-8-2M18 27l-3 12H5M5 33v11"></path><circle cx="13" cy="18" r="2"></circle></svg>Video Surveillance</div><div class="bq-div"><svg aria-hidden="true" class="bq-svg" fill="none" height="46" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 48 48" width="46"><rect height="30" rx="3" width="22" x="13" y="9"></rect><path d="M18 15h12v6H18zM19 27h.1M24 27h.1M29 27h.1M19 33h.1M24 33h.1M29 33h.1M7 17c-3 5-3 9 0 14M41 17c3 5 3 9 0 14"></path></svg>Smart Alarm Systems</div><div class="bq-div"><svg aria-hidden="true" class="bq-svg" fill="none" height="46" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 48 48" width="46"><path d="M4 24c6-9 12-13 20-13s14 4 20 13c-6 9-12 13-20 13S10 33 4 24z"></path><circle cx="24" cy="24" r="7"></circle><circle cx="24" cy="24" r="2"></circle></svg>24/7 Monitoring</div></div>
 </div></div></section>
-<section class="brands"><strong>See Options From Names You Know</strong>
-<img src="https://h.bestquotes.com/oo/h/assets/images/adt-logo.png" alt="ADT" width="88" height="88">
-<img src="https://h.bestquotes.com/oo/h/assets/images/vivint-logo.png" alt="Vivint" width="125" height="33">
+<section class="bq-brands"><strong class="bq-strong">See Options From Names You Know</strong>
+<img alt="ADT" class="bq-img-2" height="88" src="https://h.bestquotes.com/oo/h/assets/images/adt-logo.png" width="88"/>
+<img alt="Vivint" class="bq-img-2" height="33" src="https://h.bestquotes.com/oo/h/assets/images/vivint-logo.png" width="125"/>
 <span>...and many more.</span></section>
-<section class="protect"><div class="wrap"><div>
-<h2>Feel Good About Locking Up at Night</h2>
-<p>Every home is different. Yours might need one doorbell camera, or sensors on every door and window. Tell us about your place, and we’ll help you find a system that fits it.</p>
-<p>A new system could even help lower your homeowners’ insurance, so ask your insurer about it.</p>
-<a class="btn" href="#zip">Find My System</a></div>
-<img src="https://h.bestquotes.com/oo/h/assets/images/family-photography.webp" alt="Parents playing with their daughter at home" width="621" height="503" loading="lazy">
+<section class="bq-protect"><div class="bq-wrap-3"><div>
+<h2 class="bq-h2">Feel Good About Locking Up at Night</h2>
+<p class="bq-p">Every home is different. Yours might need one doorbell camera, or sensors on every door and window. Tell us about your place, and we’ll help you find a system that fits it.</p>
+<p class="bq-p">A new system could even help lower your homeowners’ insurance, so ask your insurer about it.</p>
+<a class="bq-btn-2" href="#zip">Find My System</a></div>
+<img alt="Parents playing with their daughter at home" class="bq-img-3" height="503" loading="lazy" src="https://h.bestquotes.com/oo/h/assets/images/family-photography.webp" width="621"/>
 </div></section>
-<section class="know"><div class="wrap"><h2>Before You Choose a System</h2><div class="list">
-<details><summary>Which system is right for me?</summary><p>It depends on your home’s layout, your lifestyle and your budget. A provider can walk you through what each option covers and what it costs.</p></details>
-<details><summary>Wired or wireless?</summary><p>Both are available. A provider can help you decide which suits your home.</p></details>
-<details><summary>What equipment can I get?</summary><p>You can start small or connect your whole home. Options could include:</p><ul><li>Smart locks and keyless entry</li><li>24/7 monitoring services</li><li>Indoor and outdoor cameras</li><li>Motion detectors and sensors</li></ul></details>
-<details><summary>Do I need cameras?</summary><p>Cameras can help deter intruders and let you check in from your phone. Think about which entry points matter most, indoors and out.</p></details>
-<details><summary>What happens after I enter my ZIP?</summary><p>We’ll ask a few questions, starting with your property type. Then we’ll connect you with security providers, and you decide what to do next.</p></details>
-</div><a class="btn" href="#zip">Get My Quotes</a></div></section>
+<section class="bq-know"><div class="bq-wrap-2"><h2 class="bq-h2">Before You Choose a System</h2><div class="bq-list">
+<details class="bq-details"><summary class="bq-summary">Which system is right for me?</summary><p class="bq-p-2">It depends on your home’s layout, your lifestyle and your budget. A provider can walk you through what each option covers and what it costs.</p></details>
+<details class="bq-details"><summary class="bq-summary">Wired or wireless?</summary><p class="bq-p-2">Both are available. A provider can help you decide which suits your home.</p></details>
+<details class="bq-details"><summary class="bq-summary">What equipment can I get?</summary><p class="bq-p-2">You can start small or connect your whole home. Options could include:</p><ul class="bq-p-2"><li>Smart locks and keyless entry</li><li>24/7 monitoring services</li><li>Indoor and outdoor cameras</li><li>Motion detectors and sensors</li></ul></details>
+<details class="bq-details"><summary class="bq-summary">Do I need cameras?</summary><p class="bq-p-2">Cameras can help deter intruders and let you check in from your phone. Think about which entry points matter most, indoors and out.</p></details>
+<details class="bq-details"><summary class="bq-summary">What happens after I enter my ZIP?</summary><p class="bq-p-2">We’ll ask a few questions, starting with your property type. Then we’ll connect you with security providers, and you decide what to do next.</p></details>
+</div><a class="bq-btn-3" href="#zip">Get My Quotes</a></div></section>
 </main>
-<footer><div class="wrap">
-<img src="https://h.bestquotes.com/oo/h/assets/images/best-quotes-logo.webp" alt="BestQuotes" width="277" height="94" loading="lazy">
-<a href="https://h.bestquotes.com/terms-and-conditions">Terms Of Service</a>
-<a href="https://h.bestquotes.com/privacy-policy">Privacy Policy</a>
-<a href="https://h.bestquotes.com/affiliates">Affiliates</a>
-<button type="button" class="ot-sdk-show-settings">Cookies Settings</button>
+<footer class="bq-footer"><div class="bq-wrap-4">
+<img alt="BestQuotes" class="bq-img-4" height="94" loading="lazy" src="https://h.bestquotes.com/oo/h/assets/images/best-quotes-logo.webp" width="277"/>
+<a class="bq-a" href="https://h.bestquotes.com/terms-and-conditions">Terms Of Service</a>
+<a class="bq-a" href="https://h.bestquotes.com/privacy-policy">Privacy Policy</a>
+<a class="bq-a" href="https://h.bestquotes.com/affiliates">Affiliates</a>
+<button class="bq-a" type="button">Cookies Settings</button>
 <span>© 2026 BestQuotes Corp, Inc. All Rights Reserved.</span>
-</div></footer></div>
+</div></footer>
+</div>
