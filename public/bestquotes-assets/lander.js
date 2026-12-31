@@ -6,7 +6,8 @@
   if (!live) {
     var note = d.createElement("p");
     note.className = "demo-bar";
-    note.textContent = "Demo page. Not a live BestQuotes offer. ZIP codes are not sent.";
+    note.textContent = "Demo page. Not a live BestQuotes offer." +
+      (d.querySelector("form.zip") ? " ZIP codes are not sent." : " Not endorsed by the companies shown.");
     d.body.prepend(note);
   }
 
