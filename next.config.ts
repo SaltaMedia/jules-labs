@@ -15,6 +15,7 @@ const nextConfig: NextConfig = {
       { source: "/bestquotes2", destination: "/bestquotes2/index.html" },
       { source: "/bestquotes3", destination: "/bestquotes3/index.html" },
       { source: "/bestquotes-compare", destination: "/bestquotes-compare/index.html" },
+      { source: "/bestquotes-webstudioversion", destination: "/bestquotes-webstudioversion/index.html" },
     ];
   },
 };
