@@ -27,6 +27,9 @@ dl{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px} dt{font-s
 .ask{background:#eef5f4;padding:64px 0} .ask ul{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px} .ask h3{font-size:19px;color:var(--ink);margin-bottom:6px}
 @media(max-width:1000px){.co{grid-template-columns:1fr 200px}.co dl{grid-column:1/-1;grid-row:2}}
 @media(max-width:700px){h1{margin-top:34px}.hero{padding-bottom:40px}.lead{font-size:17px}.co{grid-template-columns:1fr;gap:18px}.co dl{grid-row:auto;grid-template-columns:1fr 1fr;gap:18px 20px}.ask{padding:48px 0}.ask ul{grid-template-columns:1fr;gap:24px}}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.opts button{display:inline-flex;align-items:center;gap:9px} dt{display:flex;align-items:center;gap:7px} .go .btn{gap:7px;font-size:16px;white-space:nowrap} .go .i{width:17px;height:17px}
+.co h2 img{max-height:72px;object-fit:contain;object-position:left} .ask .i{width:38px;height:38px;stroke-width:1.600;color:var(--teal);margin-bottom:10px}
 </style>
 </head>
 <body data-version="c">
@@ -40,39 +43,39 @@ dl{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px} dt{font-s
 </div></section>
 <section class="pick"><div class="wrap"><p id="q">What matters most to you?</p>
 <div class="opts" role="group" aria-labelledby="q">
-<button type="button" data-fit="" aria-pressed="true">Show all</button>
-<button type="button" data-fit="diy" aria-pressed="false">Setting it up myself</button>
-<button type="button" data-fit="pro" aria-pressed="false">Having it installed</button>
-<button type="button" data-fit="flex" aria-pressed="false">No long contract</button>
+<button type="button" data-fit="" aria-pressed="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Show all</button>
+<button type="button" data-fit="diy" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6a5 5 0 0 0-6.5 6.3L3 17.800l3.200 3.200 5.500-5.500A5 5 0 0 0 18 9l-3 3-3-3z"/></svg>Setting it up myself</button>
+<button type="button" data-fit="pro" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.5-4.500 3.500-7 8-7s7.500 2.500 8 7"/></svg>Having it installed</button>
+<button type="button" data-fit="flex" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>No long contract</button>
 </div></div></section>
 <section class="list"><div class="wrap">
 <p class="count"><span id="n" role="status">4 companies</span>, listed A to Z. This is not a ranking.</p>
 <article class="co" data-fit="diy pro flex">
-<h2>ADT</h2>
-<dl><div><dt>Installation</dt><dd>Professional or do it yourself</dd></div><div><dt>Monitoring</dt><dd>24/7 professional monitoring</dd></div><div><dt>Contract</dt><dd>No long-term contract on DIY. Ask about professional install.</dd></div><div><dt>Starting price</dt><dd>DIY systems from $199</dd></div></dl>
-<p class="go"><a class="btn" href="https://www.adt.com" target="_blank" rel="noopener nofollow">Visit ADT</a><span>Opens adt.com</span></p>
+<h2><img src="https://h.bestquotes.com/oo/h/assets/images/adt-logo.png" alt="ADT" style="width:72px"></h2>
+<dl><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6a5 5 0 0 0-6.5 6.3L3 17.800l3.200 3.200 5.500-5.500A5 5 0 0 0 18 9l-3 3-3-3z"/></svg>Installation</dt><dd>Professional or do it yourself</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg>Monitoring</dt><dd>24/7 professional monitoring</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg>Contract</dt><dd>No long-term contract on DIY. Ask about professional install.</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-7.500 7.500z"/><circle cx="7.500" cy="8.500" r="1.300"/></svg>Starting price</dt><dd>DIY systems from $199</dd></div></dl>
+<p class="go"><a class="btn" href="https://www.adt.com" target="_blank" rel="noopener nofollow">Visit ADT<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h10v10M19 5L6 18"/></svg></a><span>Opens adt.com</span></p>
 </article>
 <article class="co" data-fit="pro">
-<h2>Brinks Home</h2>
-<dl><div><dt>Installation</dt><dd>Professional</dd></div><div><dt>Monitoring</dt><dd>24/7 professional monitoring</dd></div><div><dt>Contract</dt><dd>Not listed on its website. Ask before you sign.</dd></div><div><dt>Starting price</dt><dd>By quote</dd></div></dl>
-<p class="go"><a class="btn" href="https://brinkshome.com" target="_blank" rel="noopener nofollow">Visit Brinks Home</a><span>Opens brinkshome.com</span></p>
+<h2><img src="https://images.ctfassets.net/n58cc9djl3c5/2DGVGkSCNnqf9VpCLtnNrL/06ed82747845b1a291d2103ccb81caf8/brinks-logo-darkblue.png?w=400" alt="Brinks Home" style="width:170px"></h2>
+<dl><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6a5 5 0 0 0-6.5 6.3L3 17.800l3.200 3.200 5.500-5.500A5 5 0 0 0 18 9l-3 3-3-3z"/></svg>Installation</dt><dd>Professional</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg>Monitoring</dt><dd>24/7 professional monitoring</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg>Contract</dt><dd>Not listed on its website. Ask before you sign.</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-7.500 7.500z"/><circle cx="7.500" cy="8.500" r="1.300"/></svg>Starting price</dt><dd>By quote</dd></div></dl>
+<p class="go"><a class="btn" href="https://brinkshome.com" target="_blank" rel="noopener nofollow">Visit Brinks Home<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h10v10M19 5L6 18"/></svg></a><span>Opens brinkshome.com</span></p>
 </article>
 <article class="co" data-fit="diy pro flex">
-<h2>SimpliSafe</h2>
-<dl><div><dt>Installation</dt><dd>Do it yourself, or pay for a professional from $124.99</dd></div><div><dt>Monitoring</dt><dd>Optional paid plan</dd></div><div><dt>Contract</dt><dd>No long-term contract. 60-day money-back guarantee.</dd></div><div><dt>Starting price</dt><dd>Monitoring from about $1 a day</dd></div></dl>
-<p class="go"><a class="btn" href="https://simplisafe.com" target="_blank" rel="noopener nofollow">Visit SimpliSafe</a><span>Opens simplisafe.com</span></p>
+<h2><img src="https://cdn.cookielaw.org/logos/9824ffc2-7e09-40dd-9417-91127fc5c995/9c6dde6a-3379-43d5-b685-06c4565e1fe5/28014ef8-f9d4-48b4-8520-a46d0e0306e6/SimpliSafe-wordmark-RGB-BlueYellow.png" alt="SimpliSafe" style="width:160px"></h2>
+<dl><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6a5 5 0 0 0-6.5 6.3L3 17.800l3.200 3.200 5.500-5.500A5 5 0 0 0 18 9l-3 3-3-3z"/></svg>Installation</dt><dd>Do it yourself, or pay for a professional from $124.99</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg>Monitoring</dt><dd>Optional paid plan</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg>Contract</dt><dd>No long-term contract. 60-day money-back guarantee.</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-7.500 7.500z"/><circle cx="7.500" cy="8.500" r="1.300"/></svg>Starting price</dt><dd>Monitoring from about $1 a day</dd></div></dl>
+<p class="go"><a class="btn" href="https://simplisafe.com" target="_blank" rel="noopener nofollow">Visit SimpliSafe<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h10v10M19 5L6 18"/></svg></a><span>Opens simplisafe.com</span></p>
 </article>
 <article class="co" data-fit="pro flex">
-<h2>Vivint</h2>
-<dl><div><dt>Installation</dt><dd>Professional, included with purchase</dd></div><div><dt>Monitoring</dt><dd>24/7 professional monitoring, required</dd></div><div><dt>Contract</dt><dd>Month to month if you buy the equipment upfront</dd></div><div><dt>Starting price</dt><dd>Monitoring from $24.99 a month</dd></div></dl>
-<p class="go"><a class="btn" href="https://www.vivint.com" target="_blank" rel="noopener nofollow">Visit Vivint</a><span>Opens vivint.com</span></p>
+<h2><img src="https://www.vivint.com/sites/default/files/2026-05/vivint-logo.svg" alt="Vivint" style="width:130px"></h2>
+<dl><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6a5 5 0 0 0-6.5 6.3L3 17.800l3.200 3.200 5.500-5.500A5 5 0 0 0 18 9l-3 3-3-3z"/></svg>Installation</dt><dd>Professional, included with purchase</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg>Monitoring</dt><dd>24/7 professional monitoring, required</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg>Contract</dt><dd>Month to month if you buy the equipment upfront</dd></div><div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-7.500 7.500z"/><circle cx="7.500" cy="8.500" r="1.300"/></svg>Starting price</dt><dd>Monitoring from $24.99 a month</dd></div></dl>
+<p class="go"><a class="btn" href="https://www.vivint.com" target="_blank" rel="noopener nofollow">Visit Vivint<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h10v10M19 5L6 18"/></svg></a><span>Opens vivint.com</span></p>
 </article>
-<p class="src">Details come from each company’s website, checked December 30, 2026. Prices and terms can change, so confirm them with the company before you buy.</p>
+<p class="src">Details come from each company’s website, checked December 30, 2026. Prices and terms can change, so confirm them with the company before you buy. Logos belong to their owners.</p>
 </div></section>
 <section class="ask"><div class="wrap"><h2>Three Questions to Ask Before You Sign</h2><ul>
-<li><h3>What is the full monthly cost?</h3><p>Ask for equipment, monitoring and any financing in one number.</p></li>
-<li><h3>What happens if I cancel?</h3><p>Get the contract length and any cancellation fee in writing.</p></li>
-<li><h3>What works without a plan?</h3><p>Some cameras and app features need a paid subscription.</p></li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 8.500c-1-1-5.500-1.300-5.500 1.200S15 11.500 15 14.200s-5 2.300-6 1M12 6v12"/></svg><h3>What is the full monthly cost?</h3><p>Ask for equipment, monitoring and any financing in one number.</p></li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4H4v16h6M9 12h11M16 8l4 4-4 4"/></svg><h3>What happens if I cancel?</h3><p>Get the contract length and any cancellation fee in writing.</p></li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h12v10H3zM15 11l6-3v8l-6-3"/></svg><h3>What works without a plan?</h3><p>Some cameras and app features need a paid subscription.</p></li>
 </ul></div></section>
 </main>
 <footer><div class="wrap">
