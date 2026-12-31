@@ -8,6 +8,13 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: projectRoot,
   },
+  // BestQuotes lander demos: static pages in public/
+  async rewrites() {
+    return [
+      { source: "/bestquotes1", destination: "/bestquotes1/index.html" },
+      { source: "/bestquotes2", destination: "/bestquotes2/index.html" },
+    ];
+  },
 };
 
 export default nextConfig;

@@ -1,0 +1,32 @@
+@font-face{font-family:Montserrat;src:url(montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--teal:#427279;--teal-h:#3f6f77;--mint:#8fbcb3;--ink:#183335;--orange:#ff5900;--line:#d9e1e2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.55 Montserrat,Arial,sans-serif;color:#2b3b3d;background:#fff}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h2{font-size:clamp(24px,3vw,30px);line-height:1.25;color:var(--teal-h);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;border:0;border-radius:6px;background:var(--orange);color:#fff;font:800 18.7px/1 Montserrat,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#e65000}
+:focus-visible{outline:3px solid #ffb38a;outline-offset:2px}
+.zip input{width:100%;min-width:0;height:54px;border:1px solid var(--line);border-radius:6px;padding:0 16px;font:500 18px Montserrat,Arial,sans-serif;color:var(--ink);background:#fff}
+.zip input::placeholder{color:#667779}
+.err{display:none;font-weight:600;font-size:14px}
+.bad .err{display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.brands{display:flex;align-items:center;justify-content:center;gap:28px 52px;flex-wrap:wrap}
+details{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;cursor:pointer;font-weight:700;font-size:18px;color:var(--ink);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-weight:500;font-size:26px;line-height:1;color:var(--teal)}
+details[open] summary:after{content:"\2212"}
+details p,details ul{margin:0 0 18px;max-width:75ch}
+footer{background:var(--teal);color:#fff;padding:32px 0;font-size:14px}
+footer .wrap{display:flex;align-items:center;gap:16px 26px;flex-wrap:wrap}
+footer a,footer button{color:#fff;background:none;border:0;padding:0;font:inherit;text-decoration:underline;cursor:pointer}
+footer img{width:140px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.demo-bar{position:relative;z-index:2;background:#ffd84d;color:#222;text-align:center;font-weight:700;font-size:14px;padding:10px 16px}
+.demo-bar~header{top:auto}
+.demo-msg{margin-top:10px;font-weight:700;font-size:15px}
